@@ -1,23 +1,23 @@
-##3 FORMAS DE REALIZAR A DECLARAÇÃO:	
+## 3 FORMAS DE REALIZAR A DECLARAÇÃO:	
 1. Entrar com o GOV
 2. Criar uma nova declaração através de uma já existente, importando ela para o sistema
 3. Iniciando declaração em branco, informando CPF e Nome
  
-##O QUE DECLARAR SOBRE AS AÇÕES: 
+## O QUE DECLARAR SOBRE AS AÇÕES: 
 1. Posição de ações no último dia de 2021
 2. Todos os dividendos e JCP recebidos em 2021
 3. Lucros ou prejuízos de vendas de ações em 2021
 4. Provisões de JCP a receber
  
-##ONDE ACESSAR OS DADOS? 
+## ONDE ACESSAR OS DADOS? 
 1. Informe de rendimentos da corretora de valores
 2. Informe de rendimentos da bolsa de valores B3
  
-##COMO ACESSAR PELO SITE DA B3?
+## COMO ACESSAR PELO SITE DA B3?
 Área do investidor > Digitar CPF -> Realizar login -> Menu -> Extratos
  
-##PEGANDOS OS DADOS NECESSÁRIOS: 
-###POSIÇÃO DE AÇÕES NO ÚLTIMO DIA DE 2021:
+## PEGANDOS OS DADOS NECESSÁRIOS: 
+### POSIÇÃO DE AÇÕES NO ÚLTIMO DIA DE 2021:
 Menu -> Extrato -> Negociação-> Selecione as datas Jan-01-XXXX e Dez-31-XXXX -> Baixar como PDF/Excel
 
 Menu -> Extrato -> Movimentações-> Selecione as datas Jan-01-XXXX e Dez-31-XXXX -> Baixar como PDF/Excel
@@ -38,7 +38,7 @@ E na corretora é colocado os dados referentes à instituição da empresa, escr
  
 Depois inserir a situação no último dia do ano, que será referente a quantidade de ações * preço médio. 
  
-###TODOS OS DIVIDENDOS E JCP recebidos em 2021
+### TODOS OS DIVIDENDOS E JCP recebidos em 2021
 Menu -> Extrato -> Movimentação -> Selecionar Data -> Baixar em Excel
 
 - Rendimento Isento e Não Tributável
@@ -49,7 +49,7 @@ Na planilha de dividendos: filtrar por dividendos -> Selecionar a empresa (produ
 No IRPF: Informar rendimentos exclusivos para poder declarar os dividendos. 	
 Na planilha de dividendos: filtrar por juros sobre capital próprio -> Selecionar a empresa (produto) -> Somar todos os valores de juros de capital próprio. 
  
-###LUCROS OU PREJUÍZOS DE VENDAS DE AÇÕES EM 2021
+### LUCROS OU PREJUÍZOS DE VENDAS DE AÇÕES EM 2021
 Negociação -> Selecionar Data -> Ver Resumo -> Baixar em PDF
  
 **Temos 3 opções para a declaração de lucros ou prejuízos:** 
@@ -80,7 +80,7 @@ Reportar por mês lucro de venda (valor médio de venda maior do que valor médi
 **Day-Trade  (Renda Váriavel / Day-Trade)**
 Todas a ações de compra e venda no mesmo dia que possuem lucro ou prejuízo por mês.
  
-###PROVISÕES DE JCP A RECEBER
+### PROVISÕES DE JCP A RECEBER
 Proventos -> Selecionar Data -> Baixar em PDF
 	
 - Bem e Direitos (Grupo 99 - Código 07)
@@ -99,6 +99,6 @@ Dados são pegue da:
 B3 - Posição - Proventos a receber
 
 
-#**ARQUIVOS DE EXEMPLO*
+**ARQUIVOS DE EXEMPLO*
 [B3 Movimentações 2021.xlsx](https://github.com/IRPFStonks/irpf_stonks/files/9398090/B3.Movimentacoes.2021.xlsx)
 [B3 Negociações 2021.xlsx](https://github.com/IRPFStonks/irpf_stonks/files/9398091/B3.Negociacoes.2021.xlsx)
